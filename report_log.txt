@@ -1,0 +1,101 @@
+[2024-12-03 18:49:23] Received AJAX request: {"topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 18:51:29] Received AJAX request: {"topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 18:54:18] Received AJAX request: {"topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 18:59:55] Received AJAX request: {"topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 19:01:51] Received AJAX request: []
+[2024-12-03 19:02:08] Received AJAX request: {"topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 19:02:43] Received AJAX request: {"topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 19:03:23] Received AJAX request: []
+[2024-12-03 19:04:24] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 19:04:24] Processing 'report_topic' action
+[2024-12-03 19:04:24] Received data - topic_id: 7, user_id: 4, report_reason: Spam, other_reason: 
+[2024-12-03 19:04:24] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 19:04:24] User check passed: User with ID 4 exists.
+[2024-12-03 19:04:25] Report check passed: User with ID 4 has not reported topic with ID 7.
+[2024-12-03 19:04:25] Report successfully submitted: User 4 reported topic 7 with reason Spam.
+[2024-12-03 19:04:31] Received AJAX request: []
+[2024-12-03 19:05:24] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 19:05:24] Processing 'report_topic' action
+[2024-12-03 19:05:24] Received data - topic_id: 7, user_id: 4, report_reason: Spam, other_reason: 
+[2024-12-03 19:05:24] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 19:05:24] User check passed: User with ID 4 exists.
+[2024-12-03 19:05:24] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 19:05:56] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Other","other_reason":"Scammer"}
+[2024-12-03 19:05:56] Processing 'report_topic' action
+[2024-12-03 19:05:56] Received data - topic_id: 7, user_id: 4, report_reason: Other, other_reason: Scammer
+[2024-12-03 19:05:56] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 19:05:56] User check passed: User with ID 4 exists.
+[2024-12-03 19:05:56] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 19:07:23] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Other","other_reason":"Scammer"}
+[2024-12-03 19:07:23] Processing 'report_topic' action
+[2024-12-03 19:07:23] Received data - topic_id: 7, user_id: 4, report_reason: Other, other_reason: Scammer
+[2024-12-03 19:07:23] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 19:07:23] User check passed: User with ID 4 exists.
+[2024-12-03 19:07:23] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 19:07:40] Received AJAX request: []
+[2024-12-03 19:54:41] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"False Information","other_reason":""}
+[2024-12-03 19:54:41] Processing 'report_topic' action
+[2024-12-03 19:54:41] Received data - topic_id: 7, user_id: 4, report_reason: False Information, other_reason: 
+[2024-12-03 19:54:41] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 19:54:41] User check passed: User with ID 4 exists.
+[2024-12-03 19:54:41] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 21:16:10] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 21:16:10] Processing 'report_topic' action
+[2024-12-03 21:16:10] Received data - topic_id: 7, user_id: 4, report_reason: Spam, other_reason: 
+[2024-12-03 21:16:10] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 21:16:10] User check passed: User with ID 4 exists.
+[2024-12-03 21:16:10] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 21:31:28] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 21:31:28] Processing 'report_topic' action
+[2024-12-03 21:31:28] Received data - topic_id: 7, user_id: 4, report_reason: Spam, other_reason: 
+[2024-12-03 21:31:28] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 21:31:28] User check passed: User with ID 4 exists.
+[2024-12-03 21:31:28] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 21:31:45] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Offensive Content","other_reason":""}
+[2024-12-03 21:31:45] Processing 'report_topic' action
+[2024-12-03 21:31:45] Received data - topic_id: 7, user_id: 4, report_reason: Offensive Content, other_reason: 
+[2024-12-03 21:31:45] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 21:31:45] User check passed: User with ID 4 exists.
+[2024-12-03 21:31:45] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 21:40:25] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Offensive Content","other_reason":""}
+[2024-12-03 21:40:25] Processing 'report_topic' action
+[2024-12-03 21:40:25] Received data - topic_id: 7, user_id: 4, report_reason: Offensive Content, other_reason: 
+[2024-12-03 21:40:25] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 21:40:25] User check passed: User with ID 4 exists.
+[2024-12-03 21:40:25] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 21:43:48] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Offensive Content","other_reason":""}
+[2024-12-03 21:43:48] Processing 'report_topic' action
+[2024-12-03 21:43:48] Received data - topic_id: 7, user_id: 4, report_reason: Offensive Content, other_reason: 
+[2024-12-03 21:43:48] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 21:43:48] User check passed: User with ID 4 exists.
+[2024-12-03 21:43:48] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 21:47:52] Received AJAX request: {"action":"report_topic","topic_id":"7","user_id":"4","report_reason":"Offensive Content","other_reason":""}
+[2024-12-03 21:47:52] Processing 'report_topic' action
+[2024-12-03 21:47:52] Received data - topic_id: 7, user_id: 4, report_reason: Offensive Content, other_reason: 
+[2024-12-03 21:47:52] Topic check passed: Topic with ID 7 exists.
+[2024-12-03 21:47:52] User check passed: User with ID 4 exists.
+[2024-12-03 21:47:52] Report check failed: User with ID 4 has already reported topic with ID 7.
+[2024-12-03 21:48:09] Received AJAX request: {"action":"report_topic","report_reason":"Spam","other_reason":""}
+[2024-12-03 21:48:09] Processing 'report_topic' action
+[2024-12-03 21:48:09] Received data - topic_id: 0, user_id: 0, report_reason: Spam, other_reason: 
+[2024-12-03 21:48:09] Validation failed: Invalid data provided.
+[2024-12-03 21:50:40] Received AJAX request: {"action":"report_topic","topic_id":"3","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 21:50:40] Processing 'report_topic' action
+[2024-12-03 21:50:40] Received data - topic_id: 3, user_id: 4, report_reason: Spam, other_reason: 
+[2024-12-03 21:50:40] Topic check passed: Topic with ID 3 exists.
+[2024-12-03 21:50:40] User check passed: User with ID 4 exists.
+[2024-12-03 21:50:40] Report check passed: User with ID 4 has not reported topic with ID 3.
+[2024-12-03 21:50:40] Report successfully submitted: User 4 reported topic 3 with reason Spam.
+[2024-12-03 21:51:00] Received AJAX request: {"action":"report_topic","topic_id":"3","user_id":"4","report_reason":"Spam","other_reason":""}
+[2024-12-03 21:51:00] Processing 'report_topic' action
+[2024-12-03 21:51:00] Received data - topic_id: 3, user_id: 4, report_reason: Spam, other_reason: 
+[2024-12-03 21:51:00] Topic check passed: Topic with ID 3 exists.
+[2024-12-03 21:51:00] User check passed: User with ID 4 exists.
+[2024-12-03 21:51:00] Report check failed: User with ID 4 has already reported topic with ID 3.
+[2024-12-04 09:48:27] Received AJAX request: {"action":"report_topic","topic_id":"11","user_id":"1","report_reason":"Offensive Content","other_reason":""}
+[2024-12-04 09:48:27] Processing 'report_topic' action
+[2024-12-04 09:48:27] Received data - topic_id: 11, user_id: 1, report_reason: Offensive Content, other_reason: 
+[2024-12-04 09:48:27] Topic check passed: Topic with ID 11 exists.
+[2024-12-04 09:48:27] User check passed: User with ID 1 exists.
+[2024-12-04 09:48:27] Report check passed: User with ID 1 has not reported topic with ID 11.
+[2024-12-04 09:48:27] Report successfully submitted: User 1 reported topic 11 with reason Offensive Content.

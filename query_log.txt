@@ -1,0 +1,15 @@
+Checking duplicate: SELECT * FROM users WHERE username = 'abd' AND id != ''
+Insert query: INSERT INTO users SET  name = 'Abdur Rehman' , username = 'abd' , password = 'e99a18c428cb38d5f260853678922e03' , type = '2' 
+Checking duplicate: SELECT * FROM users WHERE username = 'Saad' AND id != '7'
+Update query: UPDATE users SET  name = 'Saad ' , username = 'Saad' , password = '202cb962ac59075b964b07152d234b70' , type = ''  WHERE id = 7
+Checking duplicate: SELECT * FROM users WHERE username = 'Saad' AND id != '7'
+Update query: UPDATE users SET  name = 'Saad ' , username = 'Saad' , password = '202cb962ac59075b964b07152d234b70' , type = ''  WHERE id = 7
+Checking duplicate: SELECT * FROM users WHERE username = 'Saad' AND id != '7'
+Update query: UPDATE users SET  name = 'Saad ' , username = 'Saad' , password = '202cb962ac59075b964b07152d234b70' , type = '2'  WHERE id = 7
+Checking duplicate: SELECT * FROM users WHERE username = 'MTMS2004' AND id != ''
+Checking duplicate: SELECT * FROM users WHERE username = 'surti' AND id != ''
+Insert query: INSERT INTO users SET  name = 'Taha Mustafa Surti' , username = 'surti' , password = '202cb962ac59075b964b07152d234b70' , type = '2' 
+Checking duplicate: SELECT * FROM users WHERE username = 'zamin123' AND id != '8'
+Update query: UPDATE users SET  name = 'ZaminKhan' , username = 'zamin123' , password = '202cb962ac59075b964b07152d234b70' , type = '2'  WHERE id = 8
+Checking duplicate: SELECT * FROM users WHERE username = 'MTMS2004' AND id != '5'
+Update query: UPDATE users SET  name = 'Taha Mustafa Surti' , username = 'MTMS2004' , password = '202cb962ac59075b964b07152d234b70' , type = '1'  WHERE id = 5
